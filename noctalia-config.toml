@@ -1,0 +1,152 @@
+[bar.default]
+capsule = true
+capsule_thickness = 0.78999998606741428
+center = [ "active_window" ]
+end = [ "network", "control-center", "cmd-runner", "clock" ]
+padding = 10
+start = [ "launcher", "workspaces", "wallpaper" ]
+
+[calendar]
+enabled = true
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-0000000000000002" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 368.0
+    cy = 297.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "calendar"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 368.0
+    box_width = 608.0
+    cx = 376.0
+    cy = 748.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        stat = "cpu_usage"
+        stat2 = "cpu_temp"
+
+[dock]
+enabled = true
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@FALLBACK", "lockscreen-login-box@DP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "autumn/network-toolkit", "nocode-96/cmd-runner" ]
+
+[shell]
+external_ip_enabled = true
+
+    [shell.panel]
+    transparency_mode = "soft"
+
+[theme]
+builtin = "Kanagawa"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "hyprland", "kitty" ]
+    community_ids = [ "neovim", "tmux" ]
+
+        [theme.templates.user.nvim_base16]
+        input_path = "~/.config/nvim/lua/matugen-template.lua"
+        output_path = "~/.config/nvim/lua/matugen.lua"
+        post_hook = "pkill -SIGUSR1 nvim"
+
+[wallpaper]
+directory = "/home/lucassimpson/Pictures"
+
+    [wallpaper.default]
+    path = "/home/lucassimpson/Pictures/wallhaven-ogjjpm.jpg"
+
+    [wallpaper.last]
+    path = "/home/lucassimpson/Pictures/wallhaven-ogjjpm.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "/home/lucassimpson/Pictures/wallhaven-ogjjpm.jpg"
+
+[widget.cmd-runner]
+type = "nocode-96/cmd-runner:cmd-runner"
